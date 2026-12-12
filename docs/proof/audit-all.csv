@@ -1,0 +1,61 @@
+Site,Department,Program,In scope,Status,Response,Attested by,Submitted at,Decision by,Decision,Decision comment,Decision at,Expires at,Justification
+Cedar Plaza,Retail,Accessibility,Yes,Approved,Attestation,Morgan Hale,"6 Dec 2026, 08:28 UTC",Samira Patel,Approved,Price images have alternatives.,"7 Dec 2026, 08:28 UTC",7 December 2027,Cedar Plaza images that convey price include a text alternative.
+Cedar Plaza,Retail,Cookie Consent,No,Not in scope,,,,,,,,,
+Cedar Plaza,Retail,Privacy Notice,Yes,Pending review,Attestation,Morgan Hale,"8 Dec 2026, 08:28 UTC",,,,,,Cedar Plaza published the privacy notice on the footer of the storefront this week.
+Harbor & Pine Flagship,Retail,Accessibility,Yes,Approved,Attestation,Morgan Hale,"6 Dec 2026, 08:28 UTC",Samira Patel,Approved,Checklist passed on the home page and a product page.,"7 Dec 2026, 08:28 UTC",7 December 2027,"Harbor & Pine controls have labels, focus is visible, and product images have alternatives."
+Harbor & Pine Flagship,Retail,Cookie Consent,Yes,Approved,Attestation,Morgan Hale,"6 Dec 2026, 08:28 UTC",Samira Patel,Approved,Choice appears before the analytics tag.,"7 Dec 2026, 08:28 UTC",7 December 2027,Harbor & Pine stores a cookie choice before analytics cookies run.
+Harbor & Pine Flagship,Retail,Privacy Notice,Yes,Blocked,Exception,Morgan Hale,"5 Dec 2026, 08:28 UTC",,,,,,Checkout still names the previous legal entity. Replacement copy is written and waiting on a content publish. The site should stay blocked until this is resolved or superseded.
+Lakeside Outlet,Retail,Accessibility,Yes,Approved,Attestation,Morgan Hale,"6 Dec 2026, 08:28 UTC",Samira Patel,Approved,Focus style checked.,"7 Dec 2026, 08:28 UTC",7 December 2027,Lakeside Outlet keyboard focus is visible on menus and the search field.
+Lakeside Outlet,Retail,Cookie Consent,No,Not in scope,,,,,,,,,
+Lakeside Outlet,Retail,Privacy Notice,Yes,Approved,Attestation,Morgan Hale,"7 Dec 2026, 08:28 UTC",Samira Patel,Approved,Notice matches the current template.,"8 Dec 2026, 08:28 UTC",8 December 2027,"The privacy notice on Lakeside Outlet matches the current Northbridge template, including the contact route."
+Midtown Market,Retail,Accessibility,Yes,Pending review,Attestation,Morgan Hale,"8 Dec 2026, 08:28 UTC",,,,,,"Midtown Market menus and search are labeled, and focus is visible against the green header."
+Midtown Market,Retail,Cookie Consent,Yes,Approved,Attestation,Morgan Hale,"6 Dec 2026, 08:28 UTC",Samira Patel,Approved,Panel blocks non-essential tags until a choice is stored.,"7 Dec 2026, 08:28 UTC",7 December 2027,Midtown Market shows the cookie panel on the first visit.
+Midtown Market,Retail,Privacy Notice,Yes,Expired,Attestation,Morgan Hale,"3 Nov 2025, 08:28 UTC",Riley Okonkwo,Approved,Approved against the 2025 notice.,"4 Nov 2025, 08:28 UTC",4 November 2026,Midtown Market published the 2025 privacy notice.
+North Wharf Store,Retail,Accessibility,Yes,Approved,Attestation,Morgan Hale,"6 Dec 2026, 08:28 UTC",Samira Patel,Approved,Keyboard pass on the main menu.,"7 Dec 2026, 08:28 UTC",7 December 2027,North Wharf menus can be used with a keyboard.
+North Wharf Store,Retail,Cookie Consent,No,Not in scope,,,,,,,,,
+North Wharf Store,Retail,Privacy Notice,Yes,Approved,Attestation,Riley Okonkwo,"21 Nov 2026, 08:28 UTC",Samira Patel,Approved,New notice confirmed. The earlier exception is no longer the open request.,"22 Nov 2026, 08:28 UTC",22 November 2027,The current privacy notice is now on North Wharf. This attestation supersedes the blocking exception.
+Riverside Galleria,Retail,Accessibility,Yes,Approved,Attestation,Morgan Hale,"6 Dec 2026, 08:28 UTC",Samira Patel,Approved,Form labels checked.,"7 Dec 2026, 08:28 UTC",7 December 2027,Riverside Galleria form fields are labeled and errors are named in text.
+Riverside Galleria,Retail,Cookie Consent,Yes,Approved,Attestation,Morgan Hale,"6 Dec 2026, 08:28 UTC",Samira Patel,Approved,Reject path checked.,"7 Dec 2026, 08:28 UTC",7 December 2027,"Riverside Galleria records accept and reject, and both can be changed from the footer."
+Riverside Galleria,Retail,Privacy Notice,Yes,Rejected,Attestation,Morgan Hale,"30 Nov 2026, 08:28 UTC",Samira Patel,Rejected,The notice is missing a contact route. Please add one and submit again.,"1 Dec 2026, 08:28 UTC",,Riverside Galleria shows a short privacy line in the footer.
+Brand Campaign Hub,Marketing,Accessibility,Yes,Approved,Attestation,Morgan Hale,"6 Dec 2026, 08:28 UTC",Samira Patel,Approved,Tile text checked.,"7 Dec 2026, 08:28 UTC",7 December 2027,Brand Campaign Hub campaign tiles have text alternatives.
+Brand Campaign Hub,Marketing,Cookie Consent,Yes,Pending review,Exemption,Morgan Hale,"6 Dec 2026, 08:28 UTC",,,,,,Brand Campaign Hub is a signed-in staff preview. It does not set cookies on a public browser.
+Brand Campaign Hub,Marketing,Privacy Notice,Yes,Approved,Attestation,Morgan Hale,"6 Dec 2026, 08:28 UTC",Samira Patel,Approved,Footer link is present on the sampled pages.,"7 Dec 2026, 08:28 UTC",7 December 2027,Brand Campaign Hub links the privacy notice from the footer of every campaign page.
+Email Studio,Marketing,Accessibility,No,Not in scope,,,,,,,,,
+Email Studio,Marketing,Cookie Consent,Yes,Approved,Exception,Morgan Hale,"3 Dec 2026, 08:28 UTC",Riley Okonkwo,Approved,Temporary exception accepted while cookies stay off.,"4 Dec 2026, 08:28 UTC",4 December 2027,Email Studio is migrating its preference center. Non-essential cookies stay off until the new center ships.
+Email Studio,Marketing,Privacy Notice,No,Not in scope,,,,,,,,,
+Loyalty Journal,Marketing,Accessibility,No,Not in scope,,,,,,,,,
+Loyalty Journal,Marketing,Cookie Consent,Yes,Approved,Attestation,Morgan Hale,"6 Dec 2026, 08:28 UTC",Samira Patel,Approved,Choice control is on the first screen.,"7 Dec 2026, 08:28 UTC",7 December 2027,Loyalty Journal asks for a choice and stores it against the visitor.
+Loyalty Journal,Marketing,Privacy Notice,Yes,Needs attestation,,,,,,,,,
+Seasonal Lookbook,Marketing,Accessibility,Yes,Needs attestation,,,,,,,,,
+Seasonal Lookbook,Marketing,Cookie Consent,Yes,Pending review,Exception,Morgan Hale,"7 Dec 2026, 08:28 UTC",,,,,,Seasonal Lookbook still loads a campaign cookie before the choice panel. A fix is in the next release.
+Seasonal Lookbook,Marketing,Privacy Notice,No,Not in scope,,,,,,,,,
+Social Storefront,Marketing,Accessibility,Yes,Approved,Attestation,Morgan Hale,"6 Dec 2026, 08:28 UTC",Samira Patel,Approved,Named controls and focus style.,"7 Dec 2026, 08:28 UTC",7 December 2027,Social Storefront controls are named and focus is visible.
+Social Storefront,Marketing,Cookie Consent,Yes,Rejected,Attestation,Morgan Hale,"2 Dec 2026, 08:28 UTC",Riley Okonkwo,Rejected,The banner has no reject path. A banner alone is not a recorded choice.,"3 Dec 2026, 08:28 UTC",,Social Storefront shows a cookie banner.
+Social Storefront,Marketing,Privacy Notice,No,Not in scope,,,,,,,,,
+Chat Assist,Support,Accessibility,Yes,Pending review,Attestation,Morgan Hale,"8 Dec 2026, 08:28 UTC",,,,,,"Chat Assist names the message field and the send button, and focus stays visible in the widget."
+Chat Assist,Support,Cookie Consent,No,Not in scope,,,,,,,,,
+Chat Assist,Support,Privacy Notice,No,Not in scope,,,,,,,,,
+Help Center,Support,Accessibility,Yes,Approved,Attestation,Morgan Hale,"6 Dec 2026, 08:28 UTC",Samira Patel,Approved,Search label is present.,"7 Dec 2026, 08:28 UTC",7 December 2027,Help Center search and article links are labeled.
+Help Center,Support,Cookie Consent,No,Not in scope,,,,,,,,,
+Help Center,Support,Privacy Notice,Yes,Approved,Attestation,Morgan Hale,"6 Dec 2026, 08:28 UTC",Samira Patel,Approved,Notice sits above the contact form.,"7 Dec 2026, 08:28 UTC",7 December 2027,Help Center shows the privacy notice before the contact form.
+Order Tracker,Support,Accessibility,Yes,Approved,Attestation,Morgan Hale,"6 Dec 2026, 08:28 UTC",Samira Patel,Approved,Status is written in words.,"7 Dec 2026, 08:28 UTC",7 December 2027,Order Tracker status text is available without relying on color alone.
+Order Tracker,Support,Cookie Consent,Yes,Needs attestation,,,,,,,,,
+Order Tracker,Support,Privacy Notice,No,Not in scope,,,,,,,,,
+Returns Desk,Support,Accessibility,Yes,Approved,Attestation,Morgan Hale,"6 Dec 2026, 08:28 UTC",Samira Patel,Approved,Labels sit outside the fields.,"7 Dec 2026, 08:28 UTC",7 December 2027,"Returns Desk fields have visible labels, not placeholder-only names."
+Returns Desk,Support,Cookie Consent,No,Not in scope,,,,,,,,,
+Returns Desk,Support,Privacy Notice,Yes,Pending review,Exception,Morgan Hale,"7 Dec 2026, 08:28 UTC",,,,,,Returns Desk still links to last year's notice. The new page is scheduled with the next content release.
+Careers Portal,Corporate,Accessibility,Yes,Needs attestation,,,,,,,,,
+Careers Portal,Corporate,Cookie Consent,No,Not in scope,,,,,,,,,
+Careers Portal,Corporate,Privacy Notice,Yes,Approved,Attestation,Morgan Hale,"6 Dec 2026, 08:28 UTC",Samira Patel,Approved,Applicant section matches the template.,"7 Dec 2026, 08:28 UTC",7 December 2027,Careers Portal describes applicant data and the retention window.
+Company Intranet,Corporate,Accessibility,No,Not in scope,,,,,,,,,
+Company Intranet,Corporate,Cookie Consent,No,Not in scope,,,,,,,,,
+Company Intranet,Corporate,Privacy Notice,No,Not in scope,,,,,,,,,
+Ethics Line,Corporate,Accessibility,No,Not in scope,,,,,,,,,
+Ethics Line,Corporate,Cookie Consent,No,Not in scope,,,,,,,,,
+Ethics Line,Corporate,Privacy Notice,No,Not in scope,,,,,,,,,
+Investor Briefing,Corporate,Accessibility,Yes,Approved,Attestation,Morgan Hale,"6 Dec 2026, 08:28 UTC",Samira Patel,Approved,Table headers present.,"7 Dec 2026, 08:28 UTC",7 December 2027,Investor Briefing tables have headers and the PDF link names the file type.
+Investor Briefing,Corporate,Cookie Consent,No,Not in scope,,,,,,,,,
+Investor Briefing,Corporate,Privacy Notice,No,Not in scope,,,,,,,,,
+Supplier Gateway,Corporate,Accessibility,No,Not in scope,,,,,,,,,
+Supplier Gateway,Corporate,Cookie Consent,No,Not in scope,,,,,,,,,
+Supplier Gateway,Corporate,Privacy Notice,No,Not in scope,,,,,,,,,
