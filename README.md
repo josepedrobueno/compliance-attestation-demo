@@ -81,7 +81,7 @@ This repository is not deployed. To open a **preview** later, without a producti
 
 ## How it was built
 
-The in-app page **How it was built** explains the problem, the approach, and that the demo was made with AI coding agents. It includes a hand-drawn style animation of about 45 seconds and a static storyboard. That animation is drawn in the browser. It is not footage of a person drawing on paper.
+The in-app page **How it was built** explains the problem, the approach, and that the demo was made with AI coding agents from written issues, with tests and a human play-test before merge. It embeds a 60-second whiteboard explainer at `/media/how-it-was-built.mp4`, with a short chapter list under the player. The same page describes the Next.js App Router, the server-side role checks, the SQLite audit history, the demo clock, and the Vitest suite.
 
 ## Clean room
 

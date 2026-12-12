@@ -27,9 +27,7 @@ export default async function LoginPage() {
             <path d="M4 24h28M8 24V16h20v8M7 16c5.5-8 16.5-8 22 0" fill="none" stroke="currentColor" strokeWidth="1.7" />
             <path d="M18 11.5v4.5" stroke="currentColor" strokeWidth="1.7" />
           </svg>
-          <p className="kicker" style={{ color: "#f3d7b0" }}>
-            Fictional public demo
-          </p>
+          <p className="kicker">Fictional public demo</p>
           <h1>Northbridge Retail</h1>
           <p>
             A compliance self-attestation portal. Site owners respond for each in-scope site. A lead or a reviewer decides.
