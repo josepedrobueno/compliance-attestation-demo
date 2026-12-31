@@ -12,14 +12,12 @@ function Box({
   w,
   h,
   label,
-  accent = false,
 }: {
   x: number;
   y: number;
   w: number;
   h: number;
   label: string;
-  accent?: boolean;
 }) {
   const words = label.split(" ");
   const lines: string[] = [];
@@ -39,7 +37,7 @@ function Box({
   return (
     <g>
       <rect x={x} y={y} width={w} height={h} rx="6" fill={WHITE} stroke={NAVY} strokeWidth="1.5" />
-      <rect x={x} y={y} width={w} height="4" fill={accent ? SUN : NAVY} />
+      <rect x={x} y={y} width={w} height="3" fill={SUN} />
       {lines.map((line, index) => (
         <text
           key={`${label}-${line}`}
@@ -88,7 +86,7 @@ function DesktopDiagram() {
         const x = startX + index * (boxW + gap);
         return (
           <g key={label}>
-            <Box x={x} y={y} w={boxW} h={boxH} label={label} accent={index === 0} />
+            <Box x={x} y={y} w={boxW} h={boxH} label={label} />
             {index < ENTERPRISE_FLOW.length - 1 ? (
               <g>
                 <path
@@ -99,7 +97,7 @@ function DesktopDiagram() {
                 <path
                   d={`M${x + boxW + gap - 16} ${y + boxH / 2 - 5} L${x + boxW + gap - 8} ${y + boxH / 2} L${x + boxW + gap - 16} ${y + boxH / 2 + 5}`}
                   fill="none"
-                  stroke={SUN}
+                  stroke={NAVY}
                   strokeWidth="1.8"
                 />
               </g>
@@ -107,13 +105,20 @@ function DesktopDiagram() {
           </g>
         );
       })}
+      <path
+        d={`M${appCenter} ${y + boxH} V${supportY - 36} H${supportXs[0] + supportW / 2} M${supportXs[0] + supportW / 2} ${supportY - 36} H${supportXs[2] + supportW / 2}`}
+        fill="none"
+        stroke={SLATE}
+        strokeWidth="1.4"
+        strokeDasharray="5 4"
+      />
       {ENTERPRISE_SUPPORT.map((label, index) => {
         const x = supportXs[index];
         const cx = x + supportW / 2;
         return (
           <g key={label}>
             <path
-              d={`M${cx} ${supportY} V${supportY - 36} H${appCenter} V${y + boxH}`}
+              d={`M${cx} ${supportY - 36} V${supportY}`}
               fill="none"
               stroke={SLATE}
               strokeWidth="1.4"
@@ -133,7 +138,6 @@ function MobileDiagram() {
   const x = 30;
   const startY = 16;
   const step = 92;
-  const appY = startY + 2 * step;
   const supportY = startY + ENTERPRISE_FLOW.length * step + 28;
 
   return (
@@ -153,14 +157,14 @@ function MobileDiagram() {
         const y = startY + index * step;
         return (
           <g key={label}>
-            <Box x={x} y={y} w={boxW} h={boxH} label={label} accent={index === 0} />
+            <Box x={x} y={y} w={boxW} h={boxH} label={label} />
             {index < ENTERPRISE_FLOW.length - 1 ? (
               <g>
                 <path d={`M180 ${y + boxH + 4} V${y + step - 12}`} stroke={NAVY} strokeWidth="1.6" />
                 <path
                   d={`M175 ${y + step - 18} L180 ${y + step - 10} L185 ${y + step - 18}`}
                   fill="none"
-                  stroke={SUN}
+                  stroke={NAVY}
                   strokeWidth="1.8"
                 />
               </g>
@@ -168,21 +172,16 @@ function MobileDiagram() {
           </g>
         );
       })}
+      <path
+        d={`M180 ${startY + (ENTERPRISE_FLOW.length - 1) * step + boxH} V${supportY}`}
+        fill="none"
+        stroke={SLATE}
+        strokeWidth="1.4"
+        strokeDasharray="5 4"
+      />
       {ENTERPRISE_SUPPORT.map((label, index) => {
         const y = supportY + index * 84;
-        const appMid = appY + boxH / 2;
-        return (
-          <g key={label}>
-            <path
-              d={`M${x} ${appMid} H12 V${y + 32} H${x}`}
-              fill="none"
-              stroke={SLATE}
-              strokeWidth="1.4"
-              strokeDasharray="5 4"
-            />
-            <Box x={x} y={y} w={boxW} h={64} label={label} />
-          </g>
-        );
+        return <Box key={label} x={x} y={y} w={boxW} h={64} label={label} />;
       })}
     </svg>
   );

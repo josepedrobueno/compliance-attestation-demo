@@ -36,12 +36,10 @@ export default async function EnterprisePage() {
       <ol className="enterprise-pieces">
         {ENTERPRISE_PIECES.map((piece, index) => (
           <li key={piece.id}>
-            <span className="architecture-index">0{index + 1}</span>
+            <span className="enterprise-badge">0{index + 1}</span>
             <strong>{piece.title}</strong>
-            <span>
-              {piece.shared}
-              {piece.example ? ` ${piece.example}` : ""}
-            </span>
+            <span>{piece.shared}</span>
+            {piece.example ? <span className="enterprise-example">{piece.example}</span> : null}
           </li>
         ))}
       </ol>

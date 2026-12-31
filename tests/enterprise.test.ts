@@ -85,6 +85,8 @@ describe("enterprise version page", () => {
     expect(page).toContain("ENTERPRISE_BACK");
     expect(page).not.toContain("Harbor");
     expect(diagram).toContain("strokeDasharray");
+    expect(page).toContain("enterprise-example");
+    expect(page).toContain("enterprise-badge");
     expect(diagram).toContain("enterprise-diagram-title");
     expect(shell).toContain("portalLinks");
   });
