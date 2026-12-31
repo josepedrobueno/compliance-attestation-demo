@@ -2,7 +2,8 @@ import type { Metadata } from "next";
 
 export const SITE_URL = "https://compliance-attestation-demo.vercel.app";
 export const SITE_NAME = "Northbridge Retail — Compliance self-attestation";
-export const SITE_DESCRIPTION = "A fictional public demo of a compliance self-attestation portal.";
+export const SITE_DESCRIPTION =
+  "A fictional demo of a compliance self-attestation portal: site owners respond, a lead or reviewer decides, and approvals last a year.";
 export const OG_IMAGE_PATH = "/og.png";
 export const OG_IMAGE_URL = `${SITE_URL}${OG_IMAGE_PATH}`;
 export const OG_IMAGE_WIDTH = 1200;

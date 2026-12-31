@@ -5,6 +5,7 @@ import { getClockOffsetDays, getSimulatedNow } from "@/lib/clock";
 import { getDb } from "@/lib/db";
 import { formatDate } from "@/lib/format";
 import { ROLE_LABEL } from "@/lib/labels";
+import { portalLinks } from "@/lib/nav";
 import type { Role, User } from "@/lib/types";
 import { NavLinks } from "@/components/nav-links";
 
@@ -27,13 +28,7 @@ export function AppShell({ user, children }: { user: User; children: React.React
   const db = getDb();
   const now = getSimulatedNow(db);
   const offset = getClockOffsetDays(db);
-  const links: { href: string; label: string }[] = [
-    { href: "/programs", label: "Programs" },
-    ...(user.role === "site_owner" ? [{ href: "/work", label: "My sites" }] : []),
-    { href: "/review", label: "Review" },
-    { href: "/audit", label: "Audit" },
-    { href: "/how-it-was-built", label: "How it was built" },
-  ];
+  const links = portalLinks(user.role);
 
   return (
     <div className="shell">
