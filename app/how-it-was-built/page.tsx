@@ -1,8 +1,16 @@
 import Link from "next/link";
+import type { Metadata } from "next";
 import { ArchitectureDiagram } from "@/components/architecture-diagram";
 import { PageHeader } from "@/components/page-header";
 import { getCurrentUser } from "@/lib/auth";
 import { EXPLAINER_SCENES } from "@/lib/explainer-script";
+import { shareMetadata } from "@/lib/share";
+
+export const metadata: Metadata = shareMetadata({
+  title: "How it was built — Northbridge Retail",
+  description: "How the fictional Northbridge compliance self-attestation demo was built.",
+  path: "/how-it-was-built",
+});
 
 export default async function HowItWasBuiltPage() {
   const user = await getCurrentUser();

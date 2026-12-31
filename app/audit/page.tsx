@@ -1,4 +1,5 @@
 import Link from "next/link";
+import type { Metadata } from "next";
 import { PageHeader } from "@/components/page-header";
 import { StatusBadge } from "@/components/status-badge";
 import { requireUser } from "@/lib/auth";
@@ -7,7 +8,14 @@ import { formatDate, formatDateTime } from "@/lib/format";
 import { STATUS_LABEL } from "@/lib/labels";
 import { listPrograms, simulatedNow } from "@/lib/queries";
 import { loadAudit } from "@/lib/dashboard";
+import { shareMetadata } from "@/lib/share";
 import { DEPARTMENTS, DISPLAY_STATUSES } from "@/lib/types";
+
+export const metadata: Metadata = shareMetadata({
+  title: "Audit — Northbridge Retail",
+  description: "Evidence, department scores, and the fictional audit trail for Northbridge Retail.",
+  path: "/audit",
+});
 
 function queryString(filters: { program?: string; department?: string; status?: string }): string {
   const params = new URLSearchParams();

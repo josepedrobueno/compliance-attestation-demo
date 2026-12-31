@@ -1,9 +1,17 @@
 import Link from "next/link";
+import type { Metadata } from "next";
 import { PageHeader } from "@/components/page-header";
 import { StatusBadge } from "@/components/status-badge";
 import { requireUser } from "@/lib/auth";
 import { getDb } from "@/lib/db";
 import { listPrograms, ownerRows, userByRole } from "@/lib/queries";
+import { shareMetadata } from "@/lib/share";
+
+export const metadata: Metadata = shareMetadata({
+  title: "My sites — Northbridge Retail",
+  description: "In-scope items for the fictional sites a Northbridge owner is responsible for.",
+  path: "/work",
+});
 
 export default async function WorkPage() {
   const user = await requireUser();

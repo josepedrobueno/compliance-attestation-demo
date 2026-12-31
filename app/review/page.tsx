@@ -1,4 +1,5 @@
 import Link from "next/link";
+import type { Metadata } from "next";
 import { PageHeader } from "@/components/page-header";
 import { ReviewForm } from "@/components/review-form";
 import { StatusBadge } from "@/components/status-badge";
@@ -7,6 +8,13 @@ import { getDb } from "@/lib/db";
 import { formatDate, formatDateTime } from "@/lib/format";
 import { TYPE_LABEL } from "@/lib/labels";
 import { reviewRows } from "@/lib/queries";
+import { shareMetadata } from "@/lib/share";
+
+export const metadata: Metadata = shareMetadata({
+  title: "Review queue — Northbridge Retail",
+  description: "Pending fictional submissions waiting for a lead or a reviewer.",
+  path: "/review",
+});
 
 export default async function ReviewPage() {
   const user = await requireUser();
