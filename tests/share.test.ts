@@ -57,6 +57,9 @@ describe("link preview metadata", () => {
     });
     expect(OG_IMAGE_URL).toBe(`${SITE_URL}/og.png`);
     expect(SITE_NAME).toMatch(/Northbridge Retail/);
+    expect(SITE_DESCRIPTION.length).toBeGreaterThanOrEqual(100);
+    expect(meta.openGraph?.description).toBe(SITE_DESCRIPTION);
+    expect(meta.twitter?.description).toBe(SITE_DESCRIPTION);
   });
 
   it("adds share metadata on every HTML route", () => {
