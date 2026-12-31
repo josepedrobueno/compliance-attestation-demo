@@ -1,8 +1,16 @@
 import Link from "next/link";
+import type { Metadata } from "next";
 import { PageHeader } from "@/components/page-header";
 import { requireUser } from "@/lib/auth";
 import { getDb } from "@/lib/db";
 import { listPrograms } from "@/lib/queries";
+import { shareMetadata } from "@/lib/share";
+
+export const metadata: Metadata = shareMetadata({
+  title: "Programs — Northbridge Retail",
+  description: "Three fictional compliance programs, each with its own sites in scope.",
+  path: "/programs",
+});
 
 export default async function ProgramsPage() {
   await requireUser();

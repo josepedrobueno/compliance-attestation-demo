@@ -1,4 +1,5 @@
 import Link from "next/link";
+import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { HistoryList } from "@/components/history-list";
 import { PageHeader } from "@/components/page-header";
@@ -11,6 +12,20 @@ import { getDb } from "@/lib/db";
 import { formatDate, formatDateTime } from "@/lib/format";
 import { TYPE_LABEL } from "@/lib/labels";
 import { scopeDetail } from "@/lib/queries";
+import { shareMetadata } from "@/lib/share";
+
+export async function generateMetadata({
+  params,
+}: {
+  params: Promise<{ programSlug: string; siteSlug: string }>;
+}): Promise<Metadata> {
+  const { programSlug, siteSlug } = await params;
+  return shareMetadata({
+    title: "Attestation item — Northbridge Retail",
+    description: "One fictional site and program record, with the response, decision, and history.",
+    path: `/items/${programSlug}/${siteSlug}`,
+  });
+}
 
 export default async function ItemPage({ params }: { params: Promise<{ programSlug: string; siteSlug: string }> }) {
   const user = await requireUser();

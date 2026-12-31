@@ -1,10 +1,21 @@
 import Link from "next/link";
+import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { PageHeader } from "@/components/page-header";
 import { StatusBadge } from "@/components/status-badge";
 import { requireUser } from "@/lib/auth";
 import { getDb } from "@/lib/db";
 import { programBySlug, programRows } from "@/lib/queries";
+import { shareMetadata } from "@/lib/share";
+
+export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }): Promise<Metadata> {
+  const { slug } = await params;
+  return shareMetadata({
+    title: "Program — Northbridge Retail",
+    description: "In-scope fictional sites for one Northbridge compliance program.",
+    path: `/programs/${slug}`,
+  });
+}
 
 export default async function ProgramPage({ params }: { params: Promise<{ slug: string }> }) {
   await requireUser();
