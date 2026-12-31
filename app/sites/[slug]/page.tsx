@@ -1,4 +1,5 @@
 import Link from "next/link";
+import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { HistoryList } from "@/components/history-list";
 import { PageHeader } from "@/components/page-header";
@@ -6,6 +7,16 @@ import { StatusBadge } from "@/components/status-badge";
 import { requireUser } from "@/lib/auth";
 import { getDb } from "@/lib/db";
 import { siteRecord } from "@/lib/queries";
+import { shareMetadata } from "@/lib/share";
+
+export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }): Promise<Metadata> {
+  const { slug } = await params;
+  return shareMetadata({
+    title: "Site history — Northbridge Retail",
+    description: "Program status and history for one fictional Northbridge site.",
+    path: `/sites/${slug}`,
+  });
+}
 
 export default async function SitePage({ params }: { params: Promise<{ slug: string }> }) {
   await requireUser();

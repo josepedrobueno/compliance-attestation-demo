@@ -1,11 +1,15 @@
 import { redirect } from "next/navigation";
 import Link from "next/link";
+import type { Metadata } from "next";
 import { signIn } from "@/app/actions";
 import { getCurrentUser, homePath } from "@/lib/auth";
 import { getDb } from "@/lib/db";
 import { ROLE_LABEL } from "@/lib/labels";
 import { listUsers } from "@/lib/queries";
+import { shareMetadata } from "@/lib/share";
 import type { Role } from "@/lib/types";
+
+export const metadata: Metadata = shareMetadata({ path: "/" });
 
 const COPY: Record<Role, string> = {
   site_owner: "Attests for the sites they own, or asks for an exception or an exemption.",
