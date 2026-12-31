@@ -71,6 +71,11 @@ export default async function HowItWasBuiltPage() {
         Server components and route handlers read the session and run the workflow. The client renders forms and the demo
         clock. It does not decide who may approve, supersede, or export.
       </p>
+      <p>
+        This demo stays small on purpose.{" "}
+        <Link href="/enterprise">How it would run in an enterprise</Link> sketches a generic Azure layout for the same
+        workflow.
+      </p>
       <ArchitectureDiagram />
       <p>
         A submission moves through a small state machine: pending, approved, rejected, superseded, or expired. Display status

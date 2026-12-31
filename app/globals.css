@@ -380,6 +380,65 @@ table.data tr.row-muted { color: var(--slate); }
 }
 .architecture strong { display: block; margin-bottom: 0.2rem; }
 .architecture li span:last-child { color: var(--slate); }
+.enterprise-page { max-width: 52rem; }
+.enterprise-diagram {
+  margin: 1rem 0 1.2rem;
+  padding: 1rem;
+  background: var(--white);
+  border: 1px solid var(--line);
+  border-radius: 8px;
+}
+.enterprise-flow, .enterprise-support {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 0.65rem;
+}
+.enterprise-flow { margin-bottom: 0.75rem; }
+.enterprise-flow li, .enterprise-support li, .enterprise-store {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  padding: 0.75rem 0.85rem;
+}
+.enterprise-flow li { border-top: 3px solid var(--navy); }
+.enterprise-flow li:first-child { border-top-color: var(--sun); }
+.enterprise-flow strong, .enterprise-support strong, .enterprise-store strong {
+  display: block;
+  margin-bottom: 0.15rem;
+}
+.enterprise-flow span, .enterprise-support span, .enterprise-store span { color: var(--slate); }
+.enterprise-store {
+  margin: 0.75rem 0 0;
+  border-left: 4px solid var(--sun);
+}
+.enterprise-diagram figcaption {
+  margin-top: 0.7rem;
+  color: var(--slate);
+  font-size: 0.92rem;
+}
+@media (min-width: 700px) {
+  .enterprise-flow, .enterprise-support { grid-template-columns: repeat(3, 1fr); }
+}
+.enterprise-pieces {
+  list-style: none;
+  margin: 0.4rem 0 0;
+  padding: 0;
+  display: grid;
+  gap: 0.65rem;
+}
+.enterprise-pieces li {
+  background: var(--white);
+  border: 1px solid var(--line);
+  border-top: 3px solid var(--navy);
+  border-radius: 6px;
+  padding: 0.85rem 0.9rem 0.95rem;
+}
+.enterprise-pieces strong { display: block; margin-bottom: 0.2rem; }
+.enterprise-pieces li span:last-child { color: var(--slate); }
+.enterprise-gov { margin: 0.4rem 0 0; padding-left: 1.15rem; }
+.enterprise-gov li { margin: 0.35rem 0; }
 .footnote { margin-top: 1rem; color: var(--slate); font-size: 0.92rem; }
 .sr-only {
   position: absolute;
