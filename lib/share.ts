@@ -10,7 +10,12 @@ export const OG_IMAGE_HEIGHT = 627;
 
 export function absoluteUrl(path = "/"): string {
   if (!path || path === "/") return SITE_URL;
-  return `${SITE_URL}${path.startsWith("/") ? path : `/${path}`}`;
+  const normalized = path.startsWith("/") ? path : `/${path}`;
+  const encoded = normalized
+    .split("/")
+    .map((segment) => encodeURIComponent(segment))
+    .join("/");
+  return `${SITE_URL}${encoded}`;
 }
 
 export function shareMetadata({

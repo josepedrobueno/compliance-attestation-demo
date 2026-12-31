@@ -31,6 +31,10 @@ describe("link preview metadata", () => {
     const meta = shareMetadata({ path: "/audit", title: "Audit — Northbridge Retail" });
     expect(absoluteUrl("/")).toBe(SITE_URL);
     expect(absoluteUrl("/audit")).toBe(`${SITE_URL}/audit`);
+    expect(absoluteUrl("/programs/privacy notice")).toBe(`${SITE_URL}/programs/privacy%20notice`);
+    expect(absoluteUrl("/items/cookie consent/harbor & pine")).toBe(
+      `${SITE_URL}/items/cookie%20consent/harbor%20%26%20pine`,
+    );
     expect(meta.metadataBase?.toString()).toBe(`${SITE_URL}/`);
     expect(meta.openGraph).toMatchObject({
       title: "Audit — Northbridge Retail",
