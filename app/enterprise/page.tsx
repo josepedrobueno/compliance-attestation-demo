@@ -1,8 +1,36 @@
 import Link from "next/link";
+import type { Metadata } from "next";
 import { EnterpriseDiagram } from "@/components/enterprise-diagram";
 import { PageHeader } from "@/components/page-header";
 import { getCurrentUser } from "@/lib/auth";
-import { ENTERPRISE_GOVERNANCE, ENTERPRISE_OPENING, ENTERPRISE_PIECES } from "@/lib/enterprise";
+import {
+  ENTERPRISE_DESCRIPTION,
+  ENTERPRISE_GOVERNANCE,
+  ENTERPRISE_OG_IMAGE,
+  ENTERPRISE_OPENING,
+  ENTERPRISE_PIECES,
+  ENTERPRISE_TITLE,
+  ENTERPRISE_URL,
+} from "@/lib/enterprise";
+
+export const metadata: Metadata = {
+  title: ENTERPRISE_TITLE,
+  description: ENTERPRISE_DESCRIPTION,
+  alternates: { canonical: ENTERPRISE_URL },
+  openGraph: {
+    title: ENTERPRISE_TITLE,
+    description: ENTERPRISE_DESCRIPTION,
+    url: ENTERPRISE_URL,
+    type: "website",
+    images: [{ url: ENTERPRISE_OG_IMAGE }],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: ENTERPRISE_TITLE,
+    description: ENTERPRISE_DESCRIPTION,
+    images: [ENTERPRISE_OG_IMAGE],
+  },
+};
 
 export default async function EnterprisePage() {
   const user = await getCurrentUser();
@@ -45,7 +73,7 @@ export default async function EnterprisePage() {
       </ul>
       <p className="footnote">
         Example: Harbor &amp; Pine Flagship asks for a blocking exception. A reminder can go out. Riley Okonkwo still has to
-        decide. Nothing here is a real company, a real tenant, or a real filing.
+        decide. Nothing here is a real company or a real filing.
       </p>
     </article>
   );

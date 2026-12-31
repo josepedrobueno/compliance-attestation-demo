@@ -1,7 +1,15 @@
 import fs from "fs";
 import path from "path";
 import { describe, expect, it } from "vitest";
-import { ENTERPRISE_GOVERNANCE, ENTERPRISE_OPENING, ENTERPRISE_PIECES } from "../lib/enterprise";
+import {
+  ENTERPRISE_DESCRIPTION,
+  ENTERPRISE_GOVERNANCE,
+  ENTERPRISE_OG_IMAGE,
+  ENTERPRISE_OPENING,
+  ENTERPRISE_PIECES,
+  ENTERPRISE_TITLE,
+  ENTERPRISE_URL,
+} from "../lib/enterprise";
 import { ENTERPRISE_HREF, ENTERPRISE_NAV_LABEL, portalLinks } from "../lib/nav";
 
 describe("enterprise version page", () => {
@@ -44,6 +52,24 @@ describe("enterprise version page", () => {
     expect(page).toContain("ENTERPRISE_OPENING");
     expect(page).toContain("EnterpriseDiagram");
     expect(page).toContain("Harbor &amp; Pine Flagship");
+    expect(page).not.toMatch(/supersede/i);
+    expect(page).not.toMatch(/tenant/i);
     expect(shell).toContain("portalLinks");
+  });
+
+  it("gives the enterprise page its own canonical URL and share tags", () => {
+    const page = fs.readFileSync(path.join(process.cwd(), "app/enterprise/page.tsx"), "utf8");
+    expect(ENTERPRISE_URL).toBe("https://compliance-attestation-demo.vercel.app/enterprise");
+    expect(ENTERPRISE_OG_IMAGE).toBe("https://compliance-attestation-demo.vercel.app/og.png");
+    expect(page).toContain("alternates: { canonical: ENTERPRISE_URL }");
+    expect(page).toContain("url: ENTERPRISE_URL");
+    expect(page).toContain("ENTERPRISE_OG_IMAGE");
+    expect(ENTERPRISE_TITLE).toMatch(/Enterprise/);
+    expect(ENTERPRISE_DESCRIPTION.length).toBeGreaterThan(20);
+    expect(ENTERPRISE_PIECES.find((piece) => piece.id === "identity")?.line).toMatch(/third-party keys/);
+    expect(ENTERPRISE_PIECES.find((piece) => piece.id === "database")?.line).toMatch(/replacement/);
+    expect(ENTERPRISE_GOVERNANCE[0]?.line).toBe(
+      "Keep the audit trail for the period the policy names, then archive or delete it.",
+    );
   });
 });
