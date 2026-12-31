@@ -21,6 +21,7 @@ const ROUTES = [
   "app/review/page.tsx",
   "app/audit/page.tsx",
   "app/how-it-was-built/page.tsx",
+  "app/enterprise/page.tsx",
   "app/sites/[slug]/page.tsx",
   "app/items/[programSlug]/[siteSlug]/page.tsx",
   "app/not-found.tsx",

@@ -1,79 +1,58 @@
 import Link from "next/link";
 import type { Metadata } from "next";
 import { EnterpriseDiagram } from "@/components/enterprise-diagram";
-import { PageHeader } from "@/components/page-header";
-import { getCurrentUser } from "@/lib/auth";
 import {
+  ENTERPRISE_BACK,
   ENTERPRISE_DESCRIPTION,
+  ENTERPRISE_EYEBROW,
   ENTERPRISE_GOVERNANCE,
-  ENTERPRISE_OG_IMAGE,
+  ENTERPRISE_HEADING,
+  ENTERPRISE_NOTE,
   ENTERPRISE_OPENING,
   ENTERPRISE_PIECES,
   ENTERPRISE_TITLE,
-  ENTERPRISE_URL,
 } from "@/lib/enterprise";
+import { getCurrentUser } from "@/lib/auth";
+import { shareMetadata } from "@/lib/share";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = shareMetadata({
   title: ENTERPRISE_TITLE,
   description: ENTERPRISE_DESCRIPTION,
-  alternates: { canonical: ENTERPRISE_URL },
-  openGraph: {
-    title: ENTERPRISE_TITLE,
-    description: ENTERPRISE_DESCRIPTION,
-    url: ENTERPRISE_URL,
-    type: "website",
-    images: [{ url: ENTERPRISE_OG_IMAGE }],
-  },
-  twitter: {
-    card: "summary_large_image",
-    title: ENTERPRISE_TITLE,
-    description: ENTERPRISE_DESCRIPTION,
-    images: [ENTERPRISE_OG_IMAGE],
-  },
-};
+  path: "/enterprise",
+});
 
 export default async function EnterprisePage() {
   const user = await getCurrentUser();
-
   return (
     <article className={user ? "how-page enterprise-page" : "page how-page enterprise-page"}>
-      {!user ? (
-        <p>
-          <Link href="/">Demo login</Link>
-          {" · "}
-          <Link href="/how-it-was-built">How it was built</Link>
-        </p>
-      ) : null}
-      <PageHeader
-        kicker="Enterprise version"
-        title="How this workflow would run at a larger scale"
-        lede={ENTERPRISE_OPENING}
-      />
-      <p>
-        Northbridge Retail is fictional. The picture below is a generic Azure reference for the same question: which sites
-        were in scope, who replied, and who approved.
-      </p>
+      <header className="enterprise-header">
+        <p className="enterprise-eyebrow">{ENTERPRISE_EYEBROW}</p>
+        <h1>{ENTERPRISE_HEADING}</h1>
+        <p className="lede">{ENTERPRISE_OPENING}</p>
+        <p className="enterprise-note">{ENTERPRISE_NOTE}</p>
+      </header>
       <EnterpriseDiagram />
+      <h2>What each piece does</h2>
       <ol className="enterprise-pieces">
         {ENTERPRISE_PIECES.map((piece, index) => (
           <li key={piece.id}>
             <span className="architecture-index">0{index + 1}</span>
             <strong>{piece.title}</strong>
-            <span>{piece.line}</span>
+            <span>
+              {piece.shared}
+              {piece.example ? ` ${piece.example}` : ""}
+            </span>
           </li>
         ))}
       </ol>
       <h2>Governance</h2>
       <ul className="enterprise-gov">
         {ENTERPRISE_GOVERNANCE.map((item) => (
-          <li key={item.title}>
-            <strong>{item.title}.</strong> {item.line}
-          </li>
+          <li key={item}>{item}</li>
         ))}
       </ul>
-      <p className="footnote">
-        Example: Harbor &amp; Pine Flagship asks for a blocking exception. A reminder can go out. Riley Okonkwo still has to
-        decide. Nothing here is a real company or a real filing.
+      <p className="enterprise-back">
+        <Link href="/how-it-was-built">{ENTERPRISE_BACK}</Link>
       </p>
     </article>
   );

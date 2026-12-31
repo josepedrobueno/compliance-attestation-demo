@@ -79,10 +79,10 @@ export default async function HowItWasBuiltPage() {
         Server components and route handlers read the session and run the workflow. The client renders forms and the demo
         clock. It does not decide who may approve, supersede, or export.
       </p>
+      <h2>Enterprise version</h2>
       <p>
-        This demo stays small on purpose.{" "}
-        <Link href="/enterprise">How it would run in an enterprise</Link> sketches a generic Azure layout for the same
-        workflow.
+        This demo stays small on purpose: no sign-in and no database.{" "}
+        <Link href="/enterprise">See how it would run in an enterprise.</Link>
       </p>
       <ArchitectureDiagram />
       <p>

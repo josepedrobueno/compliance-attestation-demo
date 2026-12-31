@@ -380,49 +380,43 @@ table.data tr.row-muted { color: var(--slate); }
 }
 .architecture strong { display: block; margin-bottom: 0.2rem; }
 .architecture li span:last-child { color: var(--slate); }
-.enterprise-page { max-width: 52rem; }
+.enterprise-page { max-width: 68rem; overflow-x: hidden; }
+.enterprise-header { margin-bottom: 1.2rem; }
+.enterprise-eyebrow {
+  margin: 0;
+  color: var(--slate);
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+.enterprise-eyebrow::before {
+  content: "";
+  display: block;
+  width: 2rem;
+  height: 3px;
+  background: var(--sun);
+  margin-bottom: 0.55rem;
+}
+.enterprise-note { color: var(--slate); }
 .enterprise-diagram {
   margin: 1rem 0 1.2rem;
-  padding: 1rem;
-  background: var(--white);
+  padding: 0.6rem;
+  background: var(--paper);
   border: 1px solid var(--line);
   border-radius: 8px;
 }
-.enterprise-flow, .enterprise-support {
-  list-style: none;
-  margin: 0;
-  padding: 0;
-  display: grid;
-  gap: 0.35rem;
-}
-.enterprise-flow { margin-bottom: 0.75rem; }
-.enterprise-flow li, .enterprise-support li {
-  background: var(--paper);
-  border: 1px solid var(--line);
-  border-radius: 6px;
-  padding: 0.75rem 0.85rem;
-}
-.enterprise-flow li { border-top: 3px solid var(--navy); position: relative; }
-.enterprise-flow li:first-child { border-top-color: var(--sun); }
-.enterprise-flow strong, .enterprise-support strong {
-  display: block;
-  margin-bottom: 0.15rem;
-}
-.enterprise-flow li > span:not(.enterprise-arrow), .enterprise-support span { color: var(--slate); }
-.enterprise-arrow {
-  display: block;
-  margin-top: 0.35rem;
-  color: var(--navy);
-  font-weight: 700;
-  line-height: 1;
-}
+.enterprise-svg { display: block; width: 100%; height: auto; }
+.enterprise-svg-mobile { display: none; }
 .enterprise-diagram figcaption {
   margin-top: 0.7rem;
   color: var(--slate);
   font-size: 0.92rem;
 }
-@media (min-width: 700px) {
-  .enterprise-support { grid-template-columns: repeat(3, 1fr); gap: 0.65rem; }
+.enterprise-back { margin-top: 1.4rem; }
+@media (max-width: 699px) {
+  .enterprise-svg-desktop { display: none; }
+  .enterprise-svg-mobile { display: block; }
 }
 .enterprise-pieces {
   list-style: none;
